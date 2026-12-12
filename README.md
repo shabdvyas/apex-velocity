@@ -1,2 +1,1 @@
-# apex-velocity
-APEX VELOCITY game for apexvelocity.shincraftmotion.com
+# apex-velocity - APEX VELOCITY game for game.shincraftmotion.com
